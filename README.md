@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Automation-Hermes%20Agent-2EA44F?style=flat-square&logoColor=white"/>
 </p>
 
-- 🔭 在做一个企业内部自动化工具链（私有仓库，离线单文件交付）
+- 🔭 代表作：应付账款压降攻坚驾驶舱 —— 离线单文件数据看板（公开演示，见置顶仓库）
 - 🧠 折腾中：本地大模型部署 · Agent 工作流 · 浏览器自动化
 - 🧰 常用装备：Python · Flask · 原生 JS · SQLite · Windows 自动化
 - 🎯 原则：能自动化的绝不手点，能离线的绝不联网

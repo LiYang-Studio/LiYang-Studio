@@ -16,19 +16,6 @@
 - 🧰 常用装备：Python · Flask · 原生 JS · SQLite · Windows 自动化
 - 🎯 原则：能自动化的绝不手点，能离线的绝不联网
 
-#### 📊 数据一览
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LiYang-Studio&show_icons=true&include_all_commits=true&cache_seconds=1800" height="150" alt="stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LiYang-Studio&cache_seconds=1800" height="150" alt="streak"/>
-</p>
-
-#### 🐍 贡献轨迹
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LiYang-Studio/LiYang-Studio/output/github-contribution-grid-snake.svg" alt="contribution snake"/>
-</p>
-
 ---
 
 <p align="center">🦊 · 精心维护中</p>

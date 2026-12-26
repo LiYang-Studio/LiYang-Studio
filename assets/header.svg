@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="LiYang-Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E1712"/>
+      <stop offset="1" stop-color="#14100B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E58A3A" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#E58A3A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E58A3A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E58A3A" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#E58A3A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <circle cx="132" cy="140" r="130" fill="url(#glow)"/>
+
+  <!-- subtle contour lines -->
+  <g fill="none" stroke="#E58A3A" stroke-width="2">
+    <path d="M 640 60 C 760 110, 880 40, 1010 95 S 1150 70, 1185 88" opacity="0.08"/>
+    <path d="M 620 150 C 780 200, 900 120, 1040 175 S 1160 150, 1192 165" opacity="0.06"/>
+    <path d="M 660 228 C 800 262, 950 202, 1120 242" opacity="0.05"/>
+  </g>
+
+  <!-- geometric fox mark -->
+  <g transform="translate(64,72) scale(2.1)">
+    <path d="M 8 2 L 24 20 L 2 24 Z" fill="#E58A3A"/>
+    <path d="M 56 2 L 40 20 L 62 24 Z" fill="#E58A3A"/>
+    <path d="M 10 8 L 21 19 L 6 21 Z" fill="#9C4A1E"/>
+    <path d="M 54 8 L 43 19 L 58 21 Z" fill="#9C4A1E"/>
+    <path d="M 2 24 L 24 20 L 32 25 L 40 20 L 62 24 L 32 62 Z" fill="#E58A3A"/>
+    <path d="M 23 40 L 41 40 L 32 58 Z" fill="#F6DFB8"/>
+    <path d="M 17 32 Q 21 28.5 25 32 Q 21 35.5 17 32 Z" fill="#2B180E"/>
+    <path d="M 39 32 Q 43 28.5 47 32 Q 43 35.5 39 32 Z" fill="#2B180E"/>
+    <path d="M 29 43 L 35 43 L 32 48 Z" fill="#2B180E"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="240" y="128" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="56" font-weight="600" letter-spacing="1" fill="#F3E9DA">LiYang-Studio</text>
+  <text x="242" y="172" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif" font-size="20" fill="#C9B292">Fox in the loop —— 把重复的事自动化，把省下的时间留给重要的事。</text>
+  <text x="242" y="206" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" letter-spacing="3" fill="#8C7A62">AUTOMATION · LOCAL-FIRST · DATA DASHBOARDS · AGENT WORKFLOWS</text>
+
+  <rect x="0" y="277" width="1200" height="3" fill="url(#hairline)"/>
+</svg>
